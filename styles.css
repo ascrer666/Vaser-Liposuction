@@ -1099,3 +1099,16 @@ th {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--quartz-light-gray);
+    color: var(--quartz-dark-gray);
+    font-size: 15px;
+}
+
+.site-footer p {
+    margin: 0;
+}
